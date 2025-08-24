@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>恋爱半年纪念册</title>
+    
+    <!-- 微信分享优化 -->
+    <meta name="description" content="这半年的时光，像一条静静流淌的河，载着笑声、风、与心跳的涟漪。今天，我想邀请你去聆听那些留在时光里的温柔与浪漫。">
+    <meta name="keywords" content="恋爱,纪念册,浪漫,H5">
+    <meta name="author" content="你的名字">
+    
+    <!-- 微信分享图片 -->
+    <meta property="og:title" content="恋爱半年纪念册">
+    <meta property="og:description" content="这半年的时光，像一条静静流淌的河，载着笑声、风、与心跳的涟漪。">
+    <meta property="og:image" content="https://你的域名/分享图片.jpg">
+    <meta property="og:url" content="https://你的域名/">
+    
+    <!-- 微信专用 -->
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    
+    <!-- 图标 -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 背景音乐播放器 -->
+    <div id="musicPlayer" class="music-player">
+        <div class="music-controls">
+            <button id="musicToggle" class="music-btn">
+                <span class="music-icon">🎵</span>
+            </button>
+            <div class="volume-control">
+                <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="50">
+            </div>
+        </div>
+        <audio id="bgMusic" loop>
+            <source src="background-music.mp3" type="audio/mpeg">
+            <source src="background-music.ogg" type="audio/ogg">
+            您的浏览器不支持音频播放。
+        </audio>
+    </div>
+
+    <!-- 首页 -->
+    <div id="homePage" class="page active">
+        <div class="home-content">
+            <div class="opening-text">
+                <p>这半年的时光，</p>
+                <p>像一条静静流淌的河，</p>
+                <p>载着笑声、风、与心跳的涟漪。</p>
+                <p>今天，我想邀请你去聆听那些留在时光里的温柔与浪漫。</p>
+            </div>
+            <button id="startBtn" class="start-btn">拾起浪漫时光</button>
+        </div>
+    </div>
+
+    <!-- 纪念册页面 -->
+    <div id="albumPage" class="page">
+        <div class="album-container">
+            <!-- 图片背景 -->
+            <div class="image-container">
+                <img id="currentImage" class="album-image" src="" alt="">
+            </div>
+
+            <!-- 页面顶部信息 - 叠加在图片上 -->
+            <div class="page-header">
+                <div class="time-title">
+                    <span id="currentTime" class="time"></span>
+                    <span id="currentTitle" class="title"></span>
+                </div>
+            </div>
+
+            <!-- 页面底部信息 - 叠加在图片上 -->
+            <div class="page-footer">
+                <div class="location-copy">
+                    <span id="currentLocation" class="location"></span>
+                    <p id="currentCopy" class="copy"></p>
+                </div>
+            </div>
+
+            <!-- 翻页按钮 -->
+            <div class="navigation">
+                <button id="prevBtn" class="nav-btn prev-btn">‹</button>
+                <button id="nextBtn" class="nav-btn next-btn">›</button>
+            </div>
+
+            <!-- 页码指示器 -->
+            <div class="page-indicator">
+                <span id="currentPageNum">1</span> / <span id="totalPages">8</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 结尾页面 -->
+    <div id="endingPage" class="page">
+        <div class="ending-content">
+            <div class="ending-text">
+                <p>谢谢你，</p>
+                <p>陪我走过半年的晨昏与四季。</p>
+                <p>愿未来的路上，</p>
+                <p>依旧有你并肩，</p>
+                <p>把平凡的日子，写成永恒的诗。</p>
+            </div>
+            <div id="heartIcon" class="heart-icon">❤</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
